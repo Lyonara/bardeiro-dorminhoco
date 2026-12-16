@@ -1,0 +1,36 @@
+EXEMPLO ILUSTRATIVO DE SAÍDA
+
+BARBEIRO: Barbearia aberta.
+BARBEIRO: Nenhum cliente. Vou dormir...
+CLIENTE 1: Chegou à barbearia.
+CLIENTE 1: Entrei na fila. Pessoas esperando: 1 de 3.
+CLIENTE 1: Notificando o barbeiro.
+CLIENTE 1: Aguardando o atendimento.
+BARBEIRO: Acordei e vou verificar a fila.
+BARBEIRO: Chamando cliente 1. Restam 0 na espera.
+BARBEIRO: Cortando o cabelo do cliente 1...
+CLIENTE 2: Chegou à barbearia.
+CLIENTE 2: Entrei na fila. Pessoas esperando: 1 de 3.
+CLIENTE 2: Notificando o barbeiro.
+CLIENTE 2: Aguardando o atendimento.
+CLIENTE 3: Chegou à barbearia.
+CLIENTE 3: Entrei na fila. Pessoas esperando: 2 de 3.
+CLIENTE 3: Aguardando o atendimento.
+CLIENTE 4: Chegou à barbearia.
+CLIENTE 4: Entrei na fila. Pessoas esperando: 3 de 3.
+CLIENTE 4: Aguardando o atendimento.
+CLIENTE 5: Chegou à barbearia.
+CLIENTE 5: Sala de espera cheia. Vou embora.
+BARBEIRO: Corte do cliente 1 finalizado.
+BARBEIRO: Chamando cliente 2. Restam 2 na espera.
+BARBEIRO: Cortando o cabelo do cliente 2...
+CLIENTE 1: Atendimento concluído. Estou indo embora.
+
+... os atendimentos continuam em ordem FIFO ...
+
+BARBEIRO: Fila vazia. Encerrando o expediente.
+BARBEARIA: Expediente encerrado!
+
+IMPORTANTE:
+- Esta saída é ilustrativa; mensagens podem aparecer em outra ordem.
+- A quantidade de clientes recusados depende do escalonamento das threads.
